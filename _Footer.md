@@ -1,1 +1,1 @@
-xulong.wang(at)jax.org
+The Jackson Laboratory
